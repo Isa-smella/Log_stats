@@ -96,7 +96,7 @@ log_stats_EXTERNAL_OBJECTS =
 log_stats: CMakeFiles/log_stats.dir/src/main.cpp.o
 log_stats: CMakeFiles/log_stats.dir/build.make
 log_stats: CMakeFiles/log_stats.dir/compiler_depend.ts
-log_stats: liblog_parser.a
+log_stats: liblog_core.a
 log_stats: CMakeFiles/log_stats.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable log_stats"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/log_stats.dir/link.txt --verbose=$(VERBOSE)

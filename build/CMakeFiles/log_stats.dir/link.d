@@ -3,7 +3,7 @@ log_stats: \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o \
   CMakeFiles/log_stats.dir/src/main.cpp.o \
-  liblog_parser.a \
+  liblog_core.a \
   /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libm.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libm.so \
@@ -41,7 +41,7 @@ log_stats: \
 
 CMakeFiles/log_stats.dir/src/main.cpp.o:
 
-liblog_parser.a:
+liblog_core.a:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so:
 

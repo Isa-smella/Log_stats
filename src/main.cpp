@@ -2,6 +2,7 @@
 #include <iostream>
 #include <string>
 #include "log_parser.h"
+#include "log_stats.h"
 
 int main(int argc, char* argv[]) //argument count and argument vector
 {
@@ -17,33 +18,23 @@ int main(int argc, char* argv[]) //argument count and argument vector
         return 1;
     }
 
-    int info_count{0};
-    int warn_count{0};
-    int error_count{0};
+    LogStats stats{};
 
     std::string line;
     int line_number = 0;
     while(std::getline(input, line)){
         ++line_number;
         const std::string level{parse_log_file(line)};
-        if(level == "INFO"){
-            ++info_count;
-        }
-        else if(level == "WARN"){
-            ++warn_count;
-        }
-        else if(level == "ERROR"    ){
-            ++error_count;
-        }
-        else{
-            std::cerr <<"第 "<<line_number<<"行格式错误："<<line<<"\n";
-            return 1;
+        
+        if (!record_level(stats, level)) {
+        std::cerr << "第 " << line_number
+              << " 行格式错误：" << line << '\n';
+        return 1;
         }
     }
-
-    std::cout << "INFO: " << info_count << '\n';
-    std::cout << "WARN: " << warn_count << '\n';
-    std::cout << "ERROR: " << error_count << '\n';
+    std::cout << "INFO: " << stats.info << '\n';
+    std::cout << "WARN: " << stats.warn << '\n';
+    std::cout << "ERROR: " << stats.error << '\n';
 
     return 0;
 }

@@ -168,4 +168,5 @@ CMakeFiles/log_stats.dir/src/main.cpp.o: \
  /usr/include/x86_64-linux-gnu/c++/15/bits/basic_file.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++io.h \
  /usr/include/c++/15/bits/fstream.tcc /usr/include/c++/15/iostream \
- /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/include/log_parser.h
+ /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/include/log_parser.h \
+ /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/include/log_stats.h

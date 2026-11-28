@@ -3,6 +3,7 @@
 
 CMakeFiles/log_stats.dir/src/main.cpp.o: /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/src/main.cpp \
   /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/include/log_parser.h \
+  /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/include/log_stats.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
   /usr/include/asm-generic/errno-base.h \
@@ -232,7 +233,8 @@ log_stats: /lib64/ld-linux-x86-64.so.2 \
   /usr/lib/x86_64-linux-gnu/libc_nonshared.a \
   /usr/lib/x86_64-linux-gnu/libm.so.6 \
   /usr/lib/x86_64-linux-gnu/libmvec.so.1 \
-  CMakeFiles/log_stats.dir/src/main.cpp.o
+  CMakeFiles/log_stats.dir/src/main.cpp.o \
+  liblog_parser.a
 
 
 CMakeFiles/log_stats.dir/src/main.cpp.o:
@@ -280,6 +282,8 @@ CMakeFiles/log_stats.dir/src/main.cpp.o:
 /usr/include/x86_64-linux-gnu/bits/typesizes.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/timer_t.h:
+
+liblog_parser.a:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h:
 
@@ -367,15 +371,7 @@ CMakeFiles/log_stats.dir/src/main.cpp.o:
 
 /usr/include/x86_64-linux-gnu/asm/errno.h:
 
-/usr/include/asm-generic/bitsperlong.h:
-
-/usr/lib/x86_64-linux-gnu/libm.so.6:
-
-/usr/include/c++/15/debug/assertions.h:
-
-/usr/include/c++/15/bits/std_abs.h:
-
-/usr/include/c++/15/typeinfo:
+/usr/include/time.h:
 
 /usr/include/x86_64-linux-gnu/bits/errno.h:
 
@@ -425,22 +421,6 @@ CMakeFiles/log_stats.dir/src/main.cpp.o:
 
 /usr/include/c++/15/bits/refwrap.h:
 
-/usr/include/c++/15/bits/range_access.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h:
-
-/usr/include/c++/15/bits/cxxabi_init_exception.h:
-
-/usr/lib/x86_64-linux-gnu/libmvec.so.1:
-
-/usr/include/c++/15/bits/ostream.h:
-
-/usr/include/c++/15/fstream:
-
-/usr/include/c++/15/iostream:
-
-/usr/include/c++/15/bits/cxxabi_forced.h:
-
 /usr/include/x86_64-linux-gnu/bits/time.h:
 
 /usr/include/c++/15/bits/basic_ios.tcc:
@@ -448,16 +428,6 @@ CMakeFiles/log_stats.dir/src/main.cpp.o:
 /usr/include/c++/15/backward/binders.h:
 
 /usr/include/c++/15/bits/uses_allocator_args.h:
-
-/usr/include/c++/15/bits/exception_ptr.h:
-
-/usr/include/c++/15/cstddef:
-
-/usr/include/c++/15/bits/basic_string.h:
-
-/usr/include/c++/15/bits/cpp_type_traits.h:
-
-/usr/include/c++/15/streambuf:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o:
 
@@ -477,17 +447,17 @@ CMakeFiles/log_stats.dir/src/main.cpp.o:
 
 /usr/include/c++/15/bits/locale_classes.h:
 
-/usr/include/c++/15/bit:
-
-/usr/include/pthread.h:
-
-/usr/include/c++/15/tuple:
-
-/usr/include/c++/15/bits/ranges_util.h:
-
 /usr/include/x86_64-linux-gnu/bits/waitstatus.h:
 
 /usr/include/c++/15/bits/memory_resource.h:
+
+/usr/include/c++/15/cstddef:
+
+/usr/include/c++/15/bits/exception_ptr.h:
+
+/usr/include/pthread.h:
+
+/usr/include/c++/15/bit:
 
 /usr/include/c++/15/bits/locale_classes.tcc:
 
@@ -517,9 +487,51 @@ CMakeFiles/log_stats.dir/src/main.cpp.o:
 
 /usr/include/c++/15/bits/exception.h:
 
+/usr/include/asm-generic/bitsperlong.h:
+
+/usr/lib/x86_64-linux-gnu/libm.so.6:
+
+/usr/include/c++/15/debug/assertions.h:
+
+/usr/include/c++/15/bits/std_abs.h:
+
+/usr/include/c++/15/typeinfo:
+
 /usr/include/alloca.h:
 
 /usr/include/c++/15/bits/stl_iterator.h:
+
+/usr/include/c++/15/bits/cpp_type_traits.h:
+
+/usr/include/c++/15/streambuf:
+
+/usr/include/c++/15/bits/basic_string.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h:
+
+/usr/include/c++/15/bits/cxxabi_init_exception.h:
+
+/usr/lib/x86_64-linux-gnu/libmvec.so.1:
+
+/usr/include/c++/15/bits/ostream.h:
+
+/usr/include/c++/15/fstream:
+
+/usr/include/c++/15/iostream:
+
+/usr/include/c++/15/bits/cxxabi_forced.h:
+
+/usr/include/c++/15/bits/ranges_util.h:
+
+/usr/include/c++/15/tuple:
+
+/usr/include/c++/15/bits/range_access.h:
+
+/usr/include/x86_64-linux-gnu/bits/types.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdint-intn.h:
+
+/usr/include/c++/15/concepts:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
 
@@ -577,6 +589,8 @@ CMakeFiles/log_stats.dir/src/main.cpp.o:
 
 /usr/include/c++/15/bits/stl_pair.h:
 
+/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/include/log_stats.h:
+
 /usr/include/c++/15/bits/streambuf.tcc:
 
 /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h:
@@ -602,12 +616,6 @@ CMakeFiles/log_stats.dir/src/main.cpp.o:
 /usr/include/c++/15/clocale:
 
 /usr/include/c++/15/compare:
-
-/usr/include/x86_64-linux-gnu/bits/types.h:
-
-/usr/include/x86_64-linux-gnu/bits/stdint-intn.h:
-
-/usr/include/c++/15/concepts:
 
 /usr/include/x86_64-linux-gnu/bits/types/wint_t.h:
 
@@ -694,5 +702,3 @@ CMakeFiles/log_stats.dir/src/main.cpp.o:
 /usr/include/sched.h:
 
 /usr/include/stdio.h:
-
-/usr/include/time.h:

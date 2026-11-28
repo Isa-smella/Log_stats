@@ -47,6 +47,6 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
-  "CMakeFiles/log_parser.dir/DependInfo.cmake"
+  "CMakeFiles/log_core.dir/DependInfo.cmake"
   "CMakeFiles/log_stats.dir/DependInfo.cmake"
   )

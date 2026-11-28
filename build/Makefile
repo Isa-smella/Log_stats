@@ -117,17 +117,17 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named log_parser
+# Target rules for targets named log_core
 
 # Build rule for target.
-log_parser: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 log_parser
-.PHONY : log_parser
+log_core: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 log_core
+.PHONY : log_core
 
 # fast build rule for target.
-log_parser/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_parser.dir/build.make CMakeFiles/log_parser.dir/build
-.PHONY : log_parser/fast
+log_core/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_core.dir/build.make CMakeFiles/log_core.dir/build
+.PHONY : log_core/fast
 
 #=============================================================================
 # Target rules for targets named log_stats
@@ -147,7 +147,7 @@ src/log_parser.o: src/log_parser.cpp.o
 
 # target to build an object file
 src/log_parser.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_parser.dir/build.make CMakeFiles/log_parser.dir/src/log_parser.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_core.dir/build.make CMakeFiles/log_core.dir/src/log_parser.cpp.o
 .PHONY : src/log_parser.cpp.o
 
 src/log_parser.i: src/log_parser.cpp.i
@@ -155,7 +155,7 @@ src/log_parser.i: src/log_parser.cpp.i
 
 # target to preprocess a source file
 src/log_parser.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_parser.dir/build.make CMakeFiles/log_parser.dir/src/log_parser.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_core.dir/build.make CMakeFiles/log_core.dir/src/log_parser.cpp.i
 .PHONY : src/log_parser.cpp.i
 
 src/log_parser.s: src/log_parser.cpp.s
@@ -163,8 +163,32 @@ src/log_parser.s: src/log_parser.cpp.s
 
 # target to generate assembly for a file
 src/log_parser.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_parser.dir/build.make CMakeFiles/log_parser.dir/src/log_parser.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_core.dir/build.make CMakeFiles/log_core.dir/src/log_parser.cpp.s
 .PHONY : src/log_parser.cpp.s
+
+src/log_stats.o: src/log_stats.cpp.o
+.PHONY : src/log_stats.o
+
+# target to build an object file
+src/log_stats.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_core.dir/build.make CMakeFiles/log_core.dir/src/log_stats.cpp.o
+.PHONY : src/log_stats.cpp.o
+
+src/log_stats.i: src/log_stats.cpp.i
+.PHONY : src/log_stats.i
+
+# target to preprocess a source file
+src/log_stats.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_core.dir/build.make CMakeFiles/log_core.dir/src/log_stats.cpp.i
+.PHONY : src/log_stats.cpp.i
+
+src/log_stats.s: src/log_stats.cpp.s
+.PHONY : src/log_stats.s
+
+# target to generate assembly for a file
+src/log_stats.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/log_core.dir/build.make CMakeFiles/log_core.dir/src/log_stats.cpp.s
+.PHONY : src/log_stats.cpp.s
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
@@ -198,11 +222,14 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... log_parser"
+	@echo "... log_core"
 	@echo "... log_stats"
 	@echo "... src/log_parser.o"
 	@echo "... src/log_parser.i"
 	@echo "... src/log_parser.s"
+	@echo "... src/log_stats.o"
+	@echo "... src/log_stats.i"
+	@echo "... src/log_stats.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

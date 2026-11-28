@@ -4,6 +4,7 @@
 CMakeFiles/log_stats.dir/src/main.cpp.o
  /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/src/main.cpp
  /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/include/log_parser.h
+ /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/include/log_stats.h
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h
  /usr/include/asm-generic/errno-base.h
@@ -235,4 +236,5 @@ log_stats
  /usr/lib/x86_64-linux-gnu/libm.so.6
  /usr/lib/x86_64-linux-gnu/libmvec.so.1
  /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/build/CMakeFiles/log_stats.dir/src/main.cpp.o
+ /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/build/liblog_parser.a
 

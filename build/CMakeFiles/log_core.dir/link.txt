@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblog_core.a CMakeFiles/log_core.dir/src/log_parser.cpp.o CMakeFiles/log_core.dir/src/log_stats.cpp.o
+/usr/bin/ranlib liblog_core.a
