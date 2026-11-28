@@ -16,11 +16,27 @@ int main(int argc, char* argv[])
         return 1;
     }
 
-    std::string line;
+    int info_count{0};
+    int warn_count{0};
+    int error_count{0};
 
-    while(std::getline(input,line)){
-        std::cout << line << '\n';
+    std::string line;
+    while(std::getline(input, line)){
+        if(line.starts_with("INFO")){
+            ++info_count;
+        }
+        else if(line.starts_with("WARN")){
+            ++warn_count;
+        }
+        else if(line.starts_with("ERROR")){
+            ++error_count;
+        }
     }
+
+    std::cout << "INFO: " << info_count << '\n';
+    std::cout << "WARN: " << warn_count << '\n';
+    std::cout << "ERROR: " << error_count << '\n';
 
     return 0;
 }
+
