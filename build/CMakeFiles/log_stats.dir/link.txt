@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/log_stats.dir/link.d CMakeFiles/log_stats.dir/src/main.cpp.o -o log_stats  liblog_core.a

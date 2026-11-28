@@ -1,5 +1,0 @@
-/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/build/CMakeFiles/log_core.dir
-/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/build/CMakeFiles/log_stats.dir
-/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/build/CMakeFiles/test.dir
-/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/build/CMakeFiles/edit_cache.dir
-/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/build/CMakeFiles/rebuild_cache.dir
