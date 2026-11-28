@@ -234,8 +234,10 @@ log_stats: /lib64/ld-linux-x86-64.so.2 \
   /usr/lib/x86_64-linux-gnu/libm.so.6 \
   /usr/lib/x86_64-linux-gnu/libmvec.so.1 \
   CMakeFiles/log_stats.dir/src/main.cpp.o \
-  liblog_parser.a
+  liblog_core.a
 
+
+liblog_core.a:
 
 CMakeFiles/log_stats.dir/src/main.cpp.o:
 
@@ -282,8 +284,6 @@ CMakeFiles/log_stats.dir/src/main.cpp.o:
 /usr/include/x86_64-linux-gnu/bits/typesizes.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/timer_t.h:
-
-liblog_parser.a:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h:
 

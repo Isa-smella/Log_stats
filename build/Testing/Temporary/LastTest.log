@@ -1,0 +1,19 @@
+Start testing: Nov 28 23:20 CST
+----------------------------------------------------------
+1/1 Testing: stats_demo
+1/1 Test: stats_demo
+Command: "/usr/bin/cmake" "-DPROGRAM=/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/build/log_stats" "-DINPUT_FILE=/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/samples/demo.log" "-P" "/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/tests/check_demo.cmake"
+Directory: /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/build
+"stats_demo" start time: Nov 28 23:20 CST
+Output:
+----------------------------------------------------------
+-- 统计结果正确
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"stats_demo" end time: Nov 28 23:20 CST
+"stats_demo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 28 23:20 CST
