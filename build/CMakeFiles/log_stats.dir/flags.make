@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = 
+CXX_INCLUDES = -I/home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/include
 
 CXX_FLAGS = -std=gnu++20
 

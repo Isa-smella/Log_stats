@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblog_parser.a CMakeFiles/log_parser.dir/src/log_parser.cpp.o
+/usr/bin/ranlib liblog_parser.a

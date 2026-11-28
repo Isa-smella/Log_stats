@@ -3,6 +3,7 @@
 
 CMakeFiles/log_stats.dir/src/main.cpp.o
  /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/src/main.cpp
+ /home/isa_smella/CMake学习文件/cmake-project-practice/log-stats/include/log_parser.h
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h
  /usr/include/asm-generic/errno-base.h
